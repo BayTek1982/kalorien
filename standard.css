@@ -1,0 +1,12 @@
+/* Kompass-Standard: helle Farben für die Schemata Hell und Sepia. Lädt nach den Farben der Seite. */
+:root[data-theme=light]{--grund:#f3f5f9;--karte:#fff;--rand:#d3dae4;--text:#14181f;--leise:#566072;--rot:#c23327;--gruen:#1d7a2b;--gruen-d:#e2f4e4}
+.leiste{background:color-mix(in srgb,var(--grund) 94%,transparent)}
+.marken span{background:color-mix(in srgb,var(--text) 9%,var(--karte))}
+.zu{background:var(--grund)}
+:root[data-theme=light] .filter button[aria-pressed=true]{color:#fff}
+:root[data-theme=light] .paar .b{border-color:#9fd0a6}
+.marke>:last-child{margin-left:auto}
+/* Schließen-Knopf ohne eigene Spalte: das Rezept nutzt die volle Breite */
+.zu{float:none;display:block;margin:10px 10px -52px auto}
+@media(max-width:430px){.gitter{grid-template-columns:1fr 1fr;gap:10px}.kachel div{padding:8px 9px 10px}main,.leiste>div,header{padding-left:12px;padding-right:12px}.karte>img{margin:0 auto}}
+.kachel img{height:auto}
